@@ -1,17 +1,13 @@
 # Hi there, I'm Anzhelika 👋
 
-**Email Automation Specialist • Email Designer • HTML Email Developer**
+## **Email Automation Specialist • Email Designer • HTML Email Developer**
+Ex-Frontend Developer who transforms complex code into high-converting email campaigns.
 
-I combine a frontend development background with email marketing expertise to design, code, and automate high-converting email campaigns that look great across all email clients and devices.
+I combine deep technical expertise in frontend development with best practices in email marketing and design. I know how to ensure an email displays perfectly—whether in modern Apple Mail or the notoriously finicky desktop versions of Outlook—all while maintaining clean code, high deliverability, and a sharp focus on key business metrics (open rate, click-through rate, and conversion rate).
 
----
-
-### 🚀 What I Do
-
-- **Responsive HTML Email Development:** Writing clean, cross-client table-based HTML & inline CSS (compatible with Gmail, Outlook, Apple Mail, Yahoo, and dark mode).
-- **Email Design & UI Kits:** Designing modular, brand-consistent email templates and scalable design systems in Figma.
-- **Email Automation & ESP Setup:** Building automated lifecycle flows (Welcome, Abandoned Cart, Post-Purchase, Win-back, Browse Abandonment) and integrating dynamic data.
-- **Testing & Deliverability:** Rendering tests across 90+ clients, spam-score optimization, and strict adherence to accessibility and email standards.
+- 🔭 Currently, I am focusing on: developing modular design systems for email, implementing interactivity (AMP for Email, CSS animations), and building complex automated trigger sequences.
+- 💡 My background: my experience in front-end development allows me to work seamlessly with template engines, dynamic data injection (JSON/API), regular expressions, and the automation of email production.
+- 🎯 My primary focus: creating emails that not only look great but also deliver on business objectives.
 
 ---
 
@@ -33,18 +29,22 @@ I combine a frontend development background with email marketing expertise to de
 
 ### 📂 Featured Projects
 
-- **[HiLLARY Cosmetics — Full-Cycle Email Design & Automation](link)**  
-  *UI Kit, 8 Automated Flows & Regular Campaigns*  
-  Designed a complete modular email system and responsive templates for a skincare brand, covering Welcome, Nurture, Abandoned Cart, Post-Purchase, and Win-back flows configured for eSputnik.
+- **Modular Email Design System (MJML)**
+A scalable component system for e-commerce email campaigns. Built using MJML and Gulp, it features full Dark Mode adaptation and includes MSO-specific hacks for Outlook compatibility.
 
-- **[E-Commerce Product Listings & Promo Visuals](link)**  
-  *Visual Merchandising & Conversion Design*  
-  Created high-converting product cards, promotional banners, and visual assets tailored for marketplace and e-commerce funnels.
+- **Interactive Promo Email (AMP & CSS)**
+A promotional email featuring an interactive product carousel and an accordion built with pure CSS, complete with fallbacks for email clients that do not support these features.
+
+- **Transactional Emails Pack (Liquid)**
+A suite of triggered emails (abandoned cart, order confirmation, onboarding) that utilizes complex Liquid templating logic to deliver personalized content.
 
 ---
 
 ### 📫 Get in Touch
-
-- **Telegram:** [@anzhelikaspekter](https://t.me/anzhelikaspekter)
-- **Portfolio Channel:** [Telegram Portfolio](link)
-- **Email:** [your.email@example.com](mailto:your.email@example.com)
+I am open to job opportunities (full-time or project-based) and interesting challenges in the fields of email marketing and automation!
+- LinkedIn: [@anzhelikaspekter](https://linkedin.com/in/anzhelikaspekter)
+- Telegram: [@anzhelikaspekter](https://t.me/anzhelikaspekter)
+- Behance [@anzhelikaspekter](https://www.behance.net/anzhelikaspekter)
+- Dribbble [@anzhelikaspekter](https://dribbble.com/anzhelikaspekter)
+- CodePen: [@anzhelikaspekter](https://codepen.io/anzhelikaspekter)
+- Email: [anzhelikaspekter@gmail.com](mailto:anzhelikaspekter@gmail.com)
