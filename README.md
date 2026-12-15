@@ -14,16 +14,16 @@ I combine deep technical expertise in frontend development with best practices i
 ### 🛠 Tech Stack & Tools
 
 **Code & Email Markup:**  
-`HTML5` `CSS3` `Responsive Email` `Dark Mode Optimization` `MJML` `Liquid / Dynamic Tags`
+`HTML5` `CSS3` `Responsive Email` `Dark Mode Optimization` `MSO Conditional Comments` `MJML` `Liquid / Dynamic Tags`
 
 **Design & Prototyping:**  
 `Figma` `Adobe Photoshop` `Adobe Illustrator` `Adobe InDesign`
 
 **ESP & Marketing Automation:**  
-`Klaviyo` `eSputnik` `SendPulse` `Mailchimp` `Brevo`
+`Klaviyo` `eSputnik` `SendPulse` `Mailchimp` `Brevo` `Dynamic Content & Merge Tags` `Liquid` `Automated Flows`
 
 **Testing & Workflow:**  
-`Litmus` `Email on Acid` `Git` `Webflow`
+`Cross-Client Testing` `Deliverability & Auth (SPF/DKIM/DMARC)` `Litmus / Email on Acid` `JSON / Data Logic` `RegExp` `Git` `Webflow`
 
 ---
 
